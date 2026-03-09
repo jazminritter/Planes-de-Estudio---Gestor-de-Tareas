@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planes de Estudio - Gestor de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Mis Planes de Estudio</h1>
+            <p>Gestiona tus tareas escolares</p>
+        </header>
+
+        <div class="form-section">
+            <h2>Agregar Nueva Tarea</h2>
+            <form id="taskForm">
+                <input type="text" id="taskName" placeholder="Nombre de la tarea" required>
+                <input type="text" id="subject" placeholder="Materia/Asignatura" required>
+                <input type="date" id="dueDate" required>
+                <select id="priority" required>
+                    <option value="">Selecciona Prioridad</option>
+                    <option value="baja">Baja</option>
+                    <option value="media">Media</option>
+                    <option value="alta">Alta</option>
+                </select>
+                <select id="status" required>
+                    <option value="">Selecciona Estado</option>
+                    <option value="pendiente">Pendiente</option>
+                    <option value="en-progreso">En Progreso</option>
+                    <option value="completada">Completada</option>
+                </select>
+                <textarea id="description" placeholder="Descripción (opcional)"></textarea>
+                <button type="submit">Agregar Tarea</button>
+            </form>
+        </div>
+
+        <div class="filter-section">
+            <h2>Filtrar Tareas</h2>
+            <select id="filterStatus">
+                <option value="">Todas</option>
+                <option value="pendiente">Pendiente</option>
+                <option value="en-progreso">En Progreso</option>
+                <option value="completada">Completada</option>
+            </select>
+        </div>
+
+        <div class="tasks-section">
+            <h2>Mis Tareas</h2>
+            <div id="tasksList" class="tasks-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
